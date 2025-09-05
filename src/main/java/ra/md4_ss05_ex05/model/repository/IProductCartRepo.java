@@ -10,4 +10,6 @@ public interface IProductCartRepo {
     void updateProductCart(int productId, int quantity);
     boolean isProductCartExist(int productId);
     int countProductCart();
+    float totalProductCart();
+    boolean deleteProductCart(int productId);
 }

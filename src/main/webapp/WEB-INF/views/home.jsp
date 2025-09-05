@@ -426,7 +426,7 @@
             <h1>🛍️ Danh sách sản phẩm</h1>
             <p>Khám phá và chọn lựa các sản phẩm công nghệ hàng đầu</p>
         </div>
-        <a href="#cart" class="cart-button">
+        <a href="/carts" class="cart-button">
             <span>🛒</span>
             <span>Giỏ hàng</span>
             <span class="cart-count">${cartCounter}</span>
@@ -457,6 +457,7 @@
                     </td>
                     <td class="product-description">${p.description}</td>
                     <td class="actions-cell">
+
                         <a href="/home/addToCart/${p.id}" onclick="return postMessage('Thêm vào giỏ hàng thành công')" class="add-to-cart-btn">
                             <span>🛒</span>
                             <span>Thêm vào giỏ</span>

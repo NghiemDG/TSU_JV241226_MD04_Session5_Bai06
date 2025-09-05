@@ -10,4 +10,7 @@ public interface ProductCartService {
     List<ProductCart> getAllProductCart();
     void addProductCart(int productId, int quantity );
     int productCartCount();
+    float totalProductCart();
+    void postUpdateProductCart(int productId, int quantity);
+    void deleteProductCart(int productId);
 }

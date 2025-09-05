@@ -21,6 +21,7 @@ public class HomeController {
     public String home(Model model) {
         model.addAttribute("products", productService.getAllProducts());
         model.addAttribute("cartCounter", productCartService.productCartCount());
+        model.addAttribute("carts", productCartService.getAllProductCart());
         return "home";
     }
 

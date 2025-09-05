@@ -24,4 +24,19 @@ public class ProductCartServiceImpl implements ProductCartService {
     public int productCartCount() {
         return productCartRepo.countProductCart();
     }
+
+    @Override
+    public float totalProductCart() {
+        return productCartRepo.totalProductCart();
+    }
+
+    @Override
+    public void postUpdateProductCart(int productId, int quantity) {
+        productCartRepo.postUpdateProductCart(productId,quantity);
+    }
+
+    @Override
+    public void deleteProductCart(int productId) {
+        productCartRepo.deleteProductCart(productId);
+    }
 }
